@@ -8,11 +8,11 @@ redirect_from:
 ---
 
 
-I am currently a Research Scientist at IBM Research working in the quantum ASIC/communication circuit and system areas. I had previously held internships at IBM Research, Kepler Computing Inc., and Cadence Design Systems. 
+I am currently a Research Scientist at IBM Research working in the quantum ASIC and communication circuit \& system areas. I had previously held internships at IBM Research, Kepler Computing Inc., and Cadence Design Systems. 
 
-I received my Ph.D. degree from the University of Illinois Urbana-Champaign in 2026, advised by Prof. Naresh R. Shanbhag. Previously, I received my bachelor’s degree from National Taiwan University, and my master’s from the University of Illinois Urbana-Champaign.  
+I received my Ph.D. degree from the University of Illinois Urbana-Champaign in 2026, advised by Prof. [Naresh R. Shanbhag]{https://shanbhag.ece.illinois.edu/}. Previously, I received my bachelor’s degree from National Taiwan University, and my master’s from the University of Illinois Urbana-Champaign.  
 
-I was born and raised in the warm and beautiful port city of Kaohsiung, but spent a part of my childhood living in London, UK. 
+I was born and raised in the warm and beautiful port city of Kaohsiung, but spent a part of my childhood living in London, UK. Outside of work, I am an intermediate-level bridge player (ACBL \#8867380). I represented the University of Illinois Urbana-Champaign in the Collegiate Bridge Bowl in 2023 and 2026, and ACBL District 8 in the Grand National Teams Flight C in 2022 and 2023. 
 
 
 
